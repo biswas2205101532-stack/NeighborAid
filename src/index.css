@@ -1,0 +1,24 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { font-family: 'DM Sans', sans-serif; color: #24302c; background: #f7f8f3; font-synthesis: none; text-rendering: optimizeLegibility; }
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 320px; background: #f7f8f3; }
+button, input, textarea, select { font: inherit; }
+button { cursor: pointer; }
+.serif { font-family: 'Fraunces', serif; }
+::selection { background: #cde8d2; color: #153525; }
+::-webkit-scrollbar { width: 9px; height: 9px; }
+::-webkit-scrollbar-thumb { background: #cbd5ce; border-radius: 99px; }
+
+@layer components {
+  .container-app { @apply mx-auto w-full max-w-7xl px-5 sm:px-8; }
+  .btn-primary { @apply inline-flex items-center justify-center gap-2 rounded-xl bg-[#1f5d3f] px-4 py-2.5 text-sm font-semibold text-white shadow-sm transition hover:bg-[#174a31] disabled:cursor-not-allowed disabled:opacity-50; }
+  .btn-secondary { @apply inline-flex items-center justify-center gap-2 rounded-xl border border-[#d8e0d8] bg-white px-4 py-2.5 text-sm font-semibold text-[#294137] transition hover:border-[#aabcae] hover:bg-[#f3f7f2]; }
+  .btn-ghost { @apply inline-flex items-center justify-center gap-2 rounded-xl px-3 py-2 text-sm font-semibold text-[#5b6c61] transition hover:bg-[#eaf1ea] hover:text-[#1f5d3f]; }
+  .card { @apply rounded-2xl border border-[#e1e8e0] bg-white shadow-[0_8px_30px_rgba(39,64,48,0.05)]; }
+  .label { @apply mb-1.5 block text-xs font-bold uppercase tracking-[0.12em] text-[#6d7c72]; }
+  .input { @apply w-full rounded-xl border border-[#d8e0d8] bg-white px-3.5 py-3 text-sm text-[#24302c] outline-none transition placeholder:text-[#9aa79d] focus:border-[#4f9368] focus:ring-4 focus:ring-[#d9eddd]; }
+}
